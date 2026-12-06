@@ -1,0 +1,17 @@
+category,period,demand
+math,1,28.5
+math,2,28.5
+math,3,28.5
+math,4,28.5
+coding,1,23.46666666666667
+coding,2,57.6
+coding,3,23.46666666666667
+coding,4,23.46666666666667
+commonsense,1,95.25
+commonsense,2,95.25
+commonsense,3,95.25
+commonsense,4,95.25
+reasoning,1,21.75
+reasoning,2,21.75
+reasoning,3,21.75
+reasoning,4,21.75
