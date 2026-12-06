@@ -1,0 +1,20 @@
+{
+  "m4_coefficients_match": true,
+  "m4_split_matches": true,
+  "calibration_heldout_disjoint": true,
+  "simulated_total_demand": 710,
+  "calibration_observations": 1649,
+  "heldout_observations": 710,
+  "m4_objective_absolute_gap": 2.2737367544323206e-13,
+  "report_checks_passed": 98,
+  "report_checks_total": 98,
+  "optimal_solves": 287,
+  "infeasible_solves": 20,
+  "threshold_bracket": [
+    0.03180723581463098,
+    0.031807236000895495
+  ],
+  "alpha_plateau": 0.36182708924200263,
+  "beta_threshold": 0.03304968564356358,
+  "switching_evaluated_from_actual_shares": true
+}

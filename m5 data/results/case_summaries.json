@@ -1,0 +1,676 @@
+{
+  "m4_base": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 174.95662548960345,
+    "expected_error_count": 171.04226005868702,
+    "expected_api_usd": 0.3914365430916438,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 68.26666666666668,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.7590954083680465,
+    "heldout_expected_accuracy": 0.7467785843681707,
+    "heldout_expected_api_usd": 0.38775112675604556,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.7053025658242404e-13
+    }
+  },
+  "demand_frozen_0": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 174.95662548960345,
+    "expected_error_count": 171.04226005868702,
+    "expected_api_usd": 0.3914365430916438,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 68.26666666666668,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.7590954083680465,
+    "heldout_expected_accuracy": 0.7467785843681707,
+    "heldout_expected_api_usd": 0.38775112675604556,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.7053025658242404e-13
+    }
+  },
+  "demand_scaled_0": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 174.95662548960345,
+    "expected_error_count": 171.04226005868702,
+    "expected_api_usd": 0.3914365430916438,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 68.26666666666668,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.7590954083680465,
+    "heldout_expected_accuracy": 0.7467785843681707,
+    "heldout_expected_api_usd": 0.38775112675604556,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.7053025658242404e-13
+    }
+  },
+  "demand_frozen_0.25": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 179.84388328354282,
+    "expected_error_count": 175.88104793747488,
+    "expected_api_usd": 0.3962835346067953,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 97.06666666666669,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.757204516927837,
+    "heldout_expected_accuracy": 0.7442025053857001,
+    "heldout_expected_api_usd": 0.3924783767560456,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 724.4,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.9895196601282805e-13
+    }
+  },
+  "demand_scaled_0.25": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 179.84388328354282,
+    "expected_error_count": 175.88104793747488,
+    "expected_api_usd": 0.3962835346067953,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 97.06666666666669,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.757204516927837,
+    "heldout_expected_accuracy": 0.7442025053857001,
+    "heldout_expected_api_usd": 0.3924783767560456,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 724.4,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.9895196601282805e-13
+    }
+  },
+  "demand_frozen_0.5": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 184.73114107748222,
+    "expected_error_count": 180.71983581626276,
+    "expected_api_usd": 0.40113052612194683,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 125.8666666666667,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.7553873364695955,
+    "heldout_expected_accuracy": 0.7417268474572295,
+    "heldout_expected_api_usd": 0.3972056267560456,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 738.8,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.7053025658242404e-13
+    }
+  },
+  "demand_scaled_0.5": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "total",
+    "switch_mode": "share",
+    "explicit_caps": true,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 184.73114107748222,
+    "expected_error_count": 180.71983581626276,
+    "expected_api_usd": 0.40113052612194683,
+    "switching_measure": 1.9317880628477724e-14,
+    "allocation_L1_change": 125.8666666666667,
+    "routing_share_L1_change": 1.9317880628477724e-14,
+    "minimum_redistribution_proxy": 9.658940314238862e-15,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 206.02626712524327
+      },
+      {
+        "key": [
+          2,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 234.59570150355137
+      },
+      {
+        "key": [
+          3,
+          1
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 28.56943437830811
+      }
+    ],
+    "expected_accuracy": 0.7553873364695955,
+    "heldout_expected_accuracy": 0.7417268474572295,
+    "heldout_expected_api_usd": 0.3972056267560456,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 738.8,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 3.3306690738754696e-16,
+      "objective_reconstruction_gap": 1.7053025658242404e-13
+    }
+  },
+  "equal_per_scenario": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "equal_per_scenario",
+    "switch_mode": "share",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 169.0509091347028,
+    "expected_error_count": 163.0990870034053,
+    "expected_api_usd": 0.45432056251116437,
+    "switching_measure": 14.086165061858594,
+    "allocation_L1_change": 82.35283172852526,
+    "routing_share_L1_change": 14.086165061858594,
+    "minimum_redistribution_proxy": 7.043082530929297,
+    "binding_budgets": [
+      {
+        "key": [
+          1,
+          1
+        ],
+        "slack_usd": -1.3877787807814457e-17,
+        "shadow_price_loss_per_usd": 412.05253425048653
+      }
+    ],
+    "expected_accuracy": 0.7702829760515418,
+    "heldout_expected_accuracy": 0.7521528737191008,
+    "heldout_expected_api_usd": 0.4521456467873155,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 1.3877787807814457e-17,
+      "min_allocation": -0.0,
+      "max_equality_residual": 5.551115123125783e-17,
+      "objective_reconstruction_gap": 8.526512829121202e-14
+    }
+  },
+  "single_cap_beta0.1": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "single_cap",
+    "switch_mode": "share",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 168.05837084219613,
+    "expected_error_count": 162.48541821423916,
+    "expected_api_usd": 0.4591788174914486,
+    "switching_measure": 9.811644530424944,
+    "allocation_L1_change": 78.07831119709162,
+    "routing_share_L1_change": 9.811644530424944,
+    "minimum_redistribution_proxy": 4.905822265212472,
+    "binding_budgets": [
+      {
+        "key": [
+          1,
+          2
+        ],
+        "slack_usd": -1.3877787807814457e-17,
+        "shadow_price_loss_per_usd": 396.4552594566086
+      }
+    ],
+    "expected_accuracy": 0.771147298289804,
+    "heldout_expected_accuracy": 0.7525680772675644,
+    "heldout_expected_api_usd": 0.4571205990968654,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 1.3877787807814457e-17,
+      "min_allocation": -0.0,
+      "max_equality_residual": 5.551115123125783e-17,
+      "objective_reconstruction_gap": 0.0
+    }
+  },
+  "single_cap_beta0": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.0,
+    "budget_mode": "single_cap",
+    "switch_mode": "share",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 72,
+    "objective": 166.42866285439973,
+    "expected_error_count": 161.78111699794624,
+    "expected_api_usd": 0.4647545856453482,
+    "switching_measure": 19.62328906084991,
+    "allocation_L1_change": 87.88995572751656,
+    "routing_share_L1_change": 19.62328906084991,
+    "minimum_redistribution_proxy": 9.811644530424955,
+    "binding_budgets": [
+      {
+        "key": [
+          1,
+          2
+        ],
+        "slack_usd": -1.3877787807814457e-17,
+        "shadow_price_loss_per_usd": 112.85781784617917
+      }
+    ],
+    "expected_accuracy": 0.7721392718338785,
+    "heldout_expected_accuracy": 0.7530446020140639,
+    "heldout_expected_api_usd": 0.46283029954843274,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 1.4210854715202004e-14,
+      "max_calibration_budget_violation_usd": 1.3877787807814457e-17,
+      "min_allocation": 0.0,
+      "max_equality_residual": 1.4210854715202004e-14,
+      "objective_reconstruction_gap": 2.842170943040401e-14
+    }
+  },
+  "per_model_alpha0.3": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.3,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.1,
+    "budget_mode": "per_model",
+    "switch_mode": "share",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 112,
+    "objective": 181.11212265270956,
+    "expected_error_count": 173.67910976480894,
+    "expected_api_usd": 0.48578100916875355,
+    "switching_measure": 25.752027962130917,
+    "allocation_L1_change": 68.26666666666668,
+    "routing_share_L1_change": 25.752027962130917,
+    "minimum_redistribution_proxy": 12.876013981065459,
+    "binding_budgets": [
+      {
+        "key": [
+          0,
+          1,
+          2
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 1007.4161727430393
+      },
+      {
+        "key": [
+          0,
+          2,
+          2
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 0.0
+      },
+      {
+        "key": [
+          0,
+          3,
+          2
+        ],
+        "slack_usd": 0.0,
+        "shadow_price_loss_per_usd": 251.77555602142132
+      },
+      {
+        "key": [
+          1,
+          0,
+          1
+        ],
+        "slack_usd": 2.7755575615628914e-17,
+        "shadow_price_loss_per_usd": 177.72441598022684
+      },
+      {
+        "key": [
+          1,
+          2,
+          1
+        ],
+        "slack_usd": 2.7755575615628914e-17,
+        "shadow_price_loss_per_usd": 288.4586329448715
+      },
+      {
+        "key": [
+          1,
+          3,
+          1
+        ],
+        "slack_usd": 2.7755575615628914e-17,
+        "shadow_price_loss_per_usd": 0.0
+      },
+      {
+        "key": [
+          2,
+          1,
+          2
+        ],
+        "slack_usd": -8.673617379884035e-19,
+        "shadow_price_loss_per_usd": 401.7053042364264
+      }
+    ],
+    "expected_accuracy": 0.7553815355425226,
+    "heldout_expected_accuracy": 0.7481406578558554,
+    "heldout_expected_api_usd": 0.4818337700236072,
+    "heldout_max_excess_over_mean_budget_usd": 1.1523080300267566e-05,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 8.673617379884035e-19,
+      "min_allocation": -0.0,
+      "max_equality_residual": 2.220446049250313e-16,
+      "objective_reconstruction_gap": 2.2737367544323206e-13
+    }
+  },
+  "m3_original": {
+    "status": "optimal",
+    "solver": "SciPy/HiGHS",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "alpha": 0.7,
+    "lambda_cost": 10.0,
+    "beta_switch": 0.02,
+    "budget_mode": "per_model",
+    "switch_mode": "volume",
+    "explicit_caps": false,
+    "variables": 120,
+    "constraints": 112,
+    "objective": 167.14545265297912,
+    "expected_error_count": 161.07681578165332,
+    "expected_api_usd": 0.4703303537992478,
+    "switching_measure": 68.26666666666667,
+    "allocation_L1_change": 68.26666666666667,
+    "routing_share_L1_change": 0.0,
+    "minimum_redistribution_proxy": 0.0,
+    "binding_budgets": [],
+    "expected_accuracy": 0.7731312453779531,
+    "heldout_expected_accuracy": 0.7535211267605635,
+    "heldout_expected_api_usd": 0.46854,
+    "heldout_max_excess_over_mean_budget_usd": 0.0,
+    "total_demand": 710.0,
+    "checks": {
+      "max_demand_residual": 0.0,
+      "max_calibration_budget_violation_usd": 0.0,
+      "min_allocation": 0.0,
+      "max_equality_residual": 0.0,
+      "objective_reconstruction_gap": 1.1368683772161603e-13
+    }
+  }
+}

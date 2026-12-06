@@ -1,0 +1,23 @@
+{
+  "source_repository": "https://github.com/GillianChen0323/IEOR4004-LLM-Routing",
+  "source_m4_commit": "62dc78ec306dbad60ce68cf133eeed23a8d2deb3",
+  "report_project": "https://www.overleaf.com/project/6af11fa6c2b88b3db00493a0",
+  "report_inspected": "2026-12-06",
+  "python": "3.14.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "config.json": "a57492217b9d85fef7f78d4e3f5bf1309af77a2dcaa126291a97707fbe221b11",
+    "data/routerbench_selected.csv": "712705241048d1010f77b8aec48cb92387210c85d5d2d6ae398e8cbfaf9b35b3",
+    "data/provenance.json": "de258965944c1181e0b1d10f9bf34bd75802b684f8811afef4d7f866cd764867",
+    "router_model.py": "a38423cbddaefedd4c0a2fd20752db34a25d8402f2ea0901a31d7ea47182c514",
+    "results/scenario_parameters.csv": "353f9e90a000884a0c8ade62acc2933a820f1cf1771009e581751b6fb5ed8cd5",
+    "results/split_manifest.csv": "128972c0db780954f945892f3c20a3cef6a8624c587583dd2b1e0349c030e887",
+    "results/summary.json": "8418667b896b9c5c8c4da1206b3b9a921b56bce5b0e41f7c4b2e2f227c05f2c0"
+  },
+  "note": "Reconstructed reproducible M5 implementation. Historical benchmark inputs; simulated demand; no live API calls. Original M4 files are retained."
+}

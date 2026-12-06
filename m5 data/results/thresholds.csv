@@ -1,0 +1,9 @@
+parameter,value
+alpha_feasibility_lower_infeasible,0.03180723581463098
+alpha_feasibility_upper_feasible,0.031807236000895495
+alpha_spending_plateau,0.36182708924200263
+beta_policy_change,0.03304968564356358
+lambda_quality_per_extra_dollar_math,301.298058072105
+lambda_quality_per_extra_dollar_coding,1.7830431702982912
+lambda_quality_per_extra_dollar_commonsense,496.61257461916335
+lambda_quality_per_extra_dollar_reasoning,126.31465241256632
